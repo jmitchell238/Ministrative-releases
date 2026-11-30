@@ -63,14 +63,21 @@ Most church software is a monthly subscription built for large churches. Ministr
 
 ![A family tree with five generations](screenshots/14_family_tree.png)
 
+### Teaching schedules
+
+- Set up your classes, such as Adult Sunday School or Children's Church, and plan who teaches each week, with teachers taking turns.
+- Teachers are picked from your members, by the role you choose for each class.
+- Print a schedule as a table, a calendar, or a handout for each teacher, and see exactly what will print before you print it. Or email it to your teachers.
+- Have [KernPage](https://238apps.com/kernpage/)? Fill a ready-made KernPage template with your schedule in one click.
+
 ### Your way
 
 - Choose light, dark, or follow Windows in **Settings › Appearance**.
-- Only want the library? Turn the calendar or Members off in **Settings › Features**. Nothing is deleted.
+- Only want the library? Turn the calendar, Members, or teaching schedules off in **Settings › Features**. Nothing is deleted.
 
 ![The library in dark mode](screenshots/12_library_dark.png)
 
-**Coming later:** Sermon Studio, the preaching timer, bulletins, prayer requests, and teaching schedules are not in this release yet.
+**Coming later:** Sermon Studio, the preaching timer, bulletins, and prayer requests are not in this release yet.
 
 ## Get started
 
