@@ -70,6 +70,8 @@ Most church software is a monthly subscription built for large churches. Ministr
 - Print a schedule as a table, a calendar, or a handout for each teacher, and see exactly what will print before you print it. Or email it to your teachers.
 - Have [KernPage](https://238apps.com/kernpage/)? Fill a ready-made KernPage template with your schedule in one click.
 
+![A teaching schedule, with the teacher for each week](screenshots/15_teaching_schedules.png)
+
 ### Your way
 
 - Choose light, dark, or follow Windows in **Settings › Appearance**.
