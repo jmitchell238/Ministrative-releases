@@ -97,7 +97,7 @@ When Ministrative says a new version is ready, click **Update now**, then **Inst
 - Press **F1** in Ministrative for built-in help.
 - Found a problem? Use **Settings › Report a Problem**, or email [support@ministrative.app](mailto:support@ministrative.app).
 - Have an idea or a question? [Open an issue](https://github.com/jmitchell238/Ministrative-releases/issues/new) or email us.
-- Follow news and new versions on [Facebook](https://www.facebook.com/1285815151292874).
+- Follow news and new versions on [Facebook](https://www.facebook.com/ministrativeapp/).
 
 More in [SUPPORT.md](SUPPORT.md).
 
