@@ -24,6 +24,10 @@ If Ministrative runs into an error, it writes the details to a private log file 
 
 A few buttons hand off to other programs on your computer, for example Send Feedback opens your email program, and links such as a member's website or the optional donation link in the About window open in your web browser. Nothing is sent until you choose to send it.
 
+## The optional Claude helper
+
+The Claude helper is not installed unless you tick it in the installer. It runs on your computer and reads your Ministrative data files. If you connect it to Claude, what Claude reads is handled by Anthropic under your own Claude account and Anthropic's privacy policy, not by 238 Apps. You can remove it with the uninstaller.
+
 ## Optional online features (off by default)
 
 Settings includes an "Online Features" page for features that may come in the future. It is **off by default**. In this version, if you turn it on and enter a cloud project address, the app only checks whether that address can be reached. You are never required to use it, and everything works without it.
@@ -34,7 +38,7 @@ Member information and notes can be sensitive pastoral information. You are resp
 
 ## Backups
 
-Each time data is saved, Ministrative keeps a dated backup copy in the same data folder, retaining the 10 most recent for each data file. You can also export a full backup file from Settings, Backup & Export, locked with a password you choose, and save it wherever you like.
+Each time data is saved, Ministrative keeps a dated backup copy in the same data folder, retaining the 10 most recent for each data file, plus the first backup of each day for the last 14 days. You can also export a full backup file from Settings, Backup & Export, locked with a password you choose, and save it wherever you like.
 
 ## Removing your data
 
