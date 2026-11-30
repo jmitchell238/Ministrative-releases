@@ -1,5 +1,14 @@
 # Ministrative
 
+<p>
+  <a href="https://github.com/jmitchell238/Ministrative-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/jmitchell238/Ministrative-releases?include_prereleases&label=version&color=2E5C8A"></a>
+  <img alt="Status: public beta" src="https://img.shields.io/badge/status-public%20beta-orange">
+  <a href="LICENSE.md"><img alt="License: free, proprietary" src="https://img.shields.io/badge/license-free%2C%20proprietary-blue"></a>
+  <img alt="Platform: Windows" src="https://img.shields.io/badge/platform-Windows-2E5C8A">
+  <img alt="Built with Flutter" src="https://img.shields.io/badge/built%20with-Flutter-02569B">
+  <a href="https://github.com/jmitchell238/Ministrative-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/jmitchell238/Ministrative-releases/total?color=2E5C8A"></a>
+</p>
+
 Ministrative was called MinistryBase until October 2026.
 
 **A Windows app for pastors and teachers: your sermons, your calendar, and your members, on your own computer.**
