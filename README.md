@@ -1,23 +1,34 @@
-# Ministrative
+<p align="center">
+  <img src="brand/icon.png" alt="" width="96">
+</p>
 
-<p>
+<h1 align="center">Ministrative</h1>
+
+<p align="center"><strong>A Windows app for pastors and teachers: your sermons, your calendar, and your members, on your own computer.</strong></p>
+
+<p align="center">
   <a href="https://github.com/jmitchell238/Ministrative-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/jmitchell238/Ministrative-releases?include_prereleases&label=version&color=2E5C8A"></a>
   <img alt="Status: public beta" src="https://img.shields.io/badge/status-public%20beta-orange">
   <a href="LICENSE.md"><img alt="License: free, proprietary" src="https://img.shields.io/badge/license-free%2C%20proprietary-blue"></a>
   <img alt="Platform: Windows" src="https://img.shields.io/badge/platform-Windows-2E5C8A">
   <img alt="Built with Flutter" src="https://img.shields.io/badge/built%20with-Flutter-02569B">
-  <a href="https://github.com/jmitchell238/Ministrative-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/jmitchell238/Ministrative-releases/total?color=2E5C8A"></a>
 </p>
 
-**A Windows app for pastors and teachers: your sermons, your calendar, and your members, on your own computer.**
+<p align="center">
+  <a href="https://github.com/jmitchell238/Ministrative-releases/releases/latest"><strong>Download Ministrative</strong></a> · <a href="https://ministrative.app">Website</a> · <a href="INSTALL.md">Install guide</a>
+</p>
 
 Ministrative keeps your sermons, lessons, and articles in one searchable library. It puts your services on a calendar and keeps your member directory beside them. Everything stays on your PC. It is free, with no account and no subscription.
-
-**[Download Ministrative](https://github.com/jmitchell238/Ministrative-releases/releases/latest)** · [Website](https://ministrative.app) · [Install guide](INSTALL.md)
 
 ![The Ministrative dashboard](screenshots/01_dashboard.png)
 
 > **Beta:** Ministrative is in public beta. Updates keep your data, but it is wise to export a backup first: **Settings › Backup & Export › Export Backup**.
+
+## Why Ministrative
+
+I'm a pastor. Most weeks I prepare a Sunday sermon, a Sunday School lesson, a Wednesday Bible study, and an article for the local paper, and I wanted one place to find any of them again, years later. Ministrative started as that tool for my own study and grew into an app for any pastor or teacher.
+
+Most church software is a monthly subscription built for large churches. Ministrative is free, works without the internet, keeps everything on your own computer, and is built around the needs of small churches.
 
 ## What it does
 
@@ -81,9 +92,18 @@ When Ministrative says a new version is ready, click **Update now**, then **Inst
 - Each save keeps a dated backup. Ministrative keeps the 10 most recent of each file, plus the first backup of each day for the last 14 days.
 - **Settings › Backup & Export › Export Backup** saves everything, attached files included, as one password-protected file.
 
-## Help
+## Help and feedback
 
-Press **F1** in Ministrative for built-in help. To report a problem, use **Settings › Report a Problem**. You can also email [support@ministrative.app](mailto:support@ministrative.app). More in [SUPPORT.md](SUPPORT.md).
+- Press **F1** in Ministrative for built-in help.
+- Found a problem? Use **Settings › Report a Problem**, or email [support@ministrative.app](mailto:support@ministrative.app).
+- Have an idea or a question? [Open an issue](https://github.com/jmitchell238/Ministrative-releases/issues/new) or email us.
+- Follow news and new versions on [Facebook](https://www.facebook.com/1285815151292874).
+
+More in [SUPPORT.md](SUPPORT.md).
+
+## Support Ministrative
+
+Ministrative is free, with no ads and nothing to buy. If it helps your ministry, you can [buy the developer a coffee](https://buymeacoffee.com/238apps), or simply tell a fellow pastor about it.
 
 ## Privacy and license
 

@@ -1,0 +1,37 @@
+name: Something isn't working
+description: Tell us about a problem in Ministrative.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. Please don't include names, phone numbers or other details about your members here: this page is public. For a private report, use **Settings › Report a Problem** in Ministrative.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you doing, and what went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+  - type: input
+    id: version
+    attributes:
+      label: Ministrative version
+      description: Find it in Settings › About.
+      placeholder: "1.2.1 beta 1"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10, Not sure]
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: If you can, paste or drag a screenshot here.

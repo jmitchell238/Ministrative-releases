@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Get help or report a problem privately
+    url: https://github.com/jmitchell238/Ministrative-releases/blob/main/SUPPORT.md
+    about: Built-in help (F1), Report a Problem, and email support. Use this if your report includes church or member details.
